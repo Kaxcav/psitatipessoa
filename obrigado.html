@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mensagem recebida · Tatiana Pessoa</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0C1B2E;--navy2:#1E2C44;--gold:#D4AF37;--gold-light:#E7C86A;--beige:#F5E9D6;--sand:#E6D5B8;--ink-soft:#5A6478}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Montserrat',sans-serif;background:radial-gradient(900px 500px at 80% -10%,var(--navy2),var(--navy) 60%);color:var(--beige);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;line-height:1.7}
+.box{background:rgba(245,233,214,.04);border:1px solid rgba(212,175,55,.3);border-radius:26px;box-shadow:0 30px 70px -30px rgba(0,0,0,.6);max-width:560px;width:100%;padding:56px 48px;text-align:center;backdrop-filter:blur(6px)}
+.icon{width:80px;height:80px;border-radius:50%/44%;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 26px;color:var(--gold)}
+h1{font-family:'Playfair Display',serif;font-weight:600;font-size:2rem;color:var(--beige);margin-bottom:14px;line-height:1.25}
+p{color:rgba(245,233,214,.75);margin-bottom:12px;font-size:.97rem}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:15px 30px;border-radius:999px;font-weight:600;background:var(--gold);color:var(--navy);text-decoration:none;transition:.25s}
+.btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+.back{display:block;margin-top:22px;font-size:.88rem;color:var(--gold-light);text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="icon">
+    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+  </div>
+  <h1 id="titulo">Mensagem recebida ✨</h1>
+  <p id="texto">Obrigada pela confiança. A Tatiana vai ler a sua mensagem com atenção e responder pessoalmente, em geral dentro de um dia útil.</p>
+  <p>Se preferir adiantar a conversa:</p>
+  <a class="btn" id="waBtn" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  <a class="back" href="index.html">← Voltar ao site</a>
+</div>
+<script src="assets/js/config.js"></script>
+<script>
+const C = window.SITE_CONFIG || {};
+document.getElementById("waBtn").href =
+  `https://wa.me/${C.whatsapp}?text=${encodeURIComponent("Olá, Tatiana! Acabei de enviar uma mensagem pelo site.")}`;
+if (new URLSearchParams(location.search).get("guia") === "1") {
+  document.getElementById("titulo").textContent = "O guia está a caminho ✨";
+  document.getElementById("texto").textContent =
+    "Seu e-mail foi registrado! Em breve você receberá o guia “Por que dói tanto soltar?” na sua caixa de entrada. Dê uma olhada também no spam, por garantia.";
+}
+</script>
+</body>
+</html>
