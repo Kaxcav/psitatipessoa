@@ -6,13 +6,12 @@ window.SITE_CONFIG = {
   whatsapp: "5561999296768",
   whatsappMsg: "Olá, Tatiana! Vi seu site e gostaria de agendar uma primeira conversa.",
   whatsappMsgEmpresa: "Olá, Tatiana! Vi o site e gostaria de falar sobre gestão de riscos psicossociais (NR-1) para minha empresa.",
+  whatsappMsgPerfil: "Olá, Tatiana! Quero agendar minha Análise de Perfil Comportamental (HMI).",
 
-  // E-mail que RECEBE os formulários (FormSubmit).
-  // ⚠️⚠️ TROCAR ANTES DO LANÇAMENTO pelo e-mail profissional da TATIANA —
-  // mensagens de pacientes são sensíveis e a Política de Privacidade promete
-  // que chegam direto a ela. No primeiro envio, o FormSubmit manda um e-mail
-  // "Activate" para o endereço configurado — clique uma única vez.
-  formEmail: "jotapsilvestre@hotmail.com",
+  // E-mail que RECEBE os formulários (FormSubmit) — e-mail profissional da Tatiana.
+  // ⚠️ No primeiro envio, o FormSubmit manda um e-mail "Activate" para esta
+  // caixa (tatipessoa@psicanalise.com) — a Tatiana precisa clicar uma única vez.
+  formEmail: "tatipessoa@psicanalise.com",
 
   // Link do Calendly (deixe "" para esconder os cards de agenda on-line)
   calendly: "",

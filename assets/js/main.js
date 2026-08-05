@@ -5,8 +5,10 @@
   /* WhatsApp — clínica e empresas */
   const waURL = "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(C.whatsappMsg || "");
   const waEmpURL = "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(C.whatsappMsgEmpresa || "");
+  const waPerfilURL = "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(C.whatsappMsgPerfil || C.whatsappMsg || "");
   document.querySelectorAll(".js-wa").forEach(a => { a.href = waURL; a.target = "_blank"; a.rel = "noopener"; });
   document.querySelectorAll(".js-wa-emp").forEach(a => { a.href = waEmpURL; a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll(".js-wa-perfil").forEach(a => { a.href = waPerfilURL; a.target = "_blank"; a.rel = "noopener"; });
 
   /* Redes sociais */
   document.querySelectorAll(".js-ig").forEach(a => { a.href = C.instagram; a.target = "_blank"; a.rel = "noopener"; });

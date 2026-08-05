@@ -35,9 +35,13 @@ Azul Profundo `#0C1B2E` · Azul Acinzentado `#1E2C44` · Dourado `#D4AF37` · Be
 
 Tudo em **`assets/js/config.js`**: WhatsApp, e-mail dos formulários, Calendly (opcional), Instagram, LinkedIn.
 
-- WhatsApp atual: `5561999296768` ⚠️ *(a arte da logo mostra (61) 99661-6768 — confirmar qual é o certo)*
-- E-mail dos formulários: `jotapsilvestre@hotmail.com` → trocar pelo da Tatiana. **No 1º envio o FormSubmit manda um e-mail "Activate" — clicar uma vez.**
+- WhatsApp: `5561999296768` ✅ *(confirmado no material de vendas oficial)*
+- E-mail dos formulários: `tatipessoa@psicanalise.com` ✅ *(do material oficial)*. **No 1º envio o FormSubmit manda um e-mail "Activate" para essa caixa — a Tatiana precisa clicar uma vez.**
 - Fotos: salvar `foto-tati.jpg` (hero) e `foto-tati-2.jpg` (sobre) na **raiz**. Sem elas, aparece a marca dourada (não quebra).
+
+## 💎 Produto: Análise de Perfil Comportamental (HMI)
+
+Página `analise-de-perfil-comportamental.html` — primeira aba do menu. Metodologia HMI (base MBTI/Jung, 4 dimensões 0–100%), 5 etapas (acolhimento → pré-sessão → mapeamento on-line → devolutiva → plano de ação). **Preços publicados (do material oficial):** Análise Completa 12x R$ 50 · Pacote Mudança de Nível (+5 sessões) 12x R$ 100. Botões usam a mensagem própria `whatsappMsgPerfil` do config.js. Destaques também na home e na página de análise comportamental.
 
 ## 🚀 Publicar (repo já definido: Kaxcav/psitatipessoa)
 
